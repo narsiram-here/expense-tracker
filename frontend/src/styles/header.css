@@ -1,0 +1,75 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 24px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-name {
+  display: flex;
+  color: #475569;
+  align-items: center;
+  font-size: 24px;
+}
+
+.user-name svg {
+  width: 32px;
+  height: 32px;
+}
+
+.brand,
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #5549e8;
+  color: #fff;
+  font-weight: 700;
+}
+
+.brand strong,
+.brand small {
+  display: block;
+}
+
+.brand small {
+  margin-top: 3px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.header-controls input,
+.header-controls select,
+.header-controls button {
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.header-controls input {
+  width: min(230px, 25vw);
+}
+
+@media (max-width: 760px) {
+  .app-header,
+  .header-controls {
+    flex-wrap: wrap;
+  }
+
+  .header-controls input {
+    width: 100%;
+  }
+}
